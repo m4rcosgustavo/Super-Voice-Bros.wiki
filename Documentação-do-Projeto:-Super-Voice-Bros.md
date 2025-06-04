@@ -1,4 +1,9 @@
 ## Documentação do Projeto: Super Voice Bros
+### Alunos: Marcos Gustavo da Silva Araújo e Jullyane Sandra Oliveira de Moura Medeiros
+#### INFORMÁTICA PARA INTERNET - VESPERTINO
+#### TURMA : 1V
+
+
 ### 1. Visão Geral
 
 **Tecnologias Utilizadas:** Python + Pygame + Reconhecimento de Voz
