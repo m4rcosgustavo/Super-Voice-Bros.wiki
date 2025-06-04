@@ -1,8 +1,14 @@
-## Documentação do Projeto: Super Voice Bros
-### Alunos: Marcos Gustavo da Silva Araújo e Jullyane Sandra Oliveira de Moura Medeiros
-#### INFORMÁTICA PARA INTERNET - VESPERTINO
-#### TURMA : 1V
+# INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA DO RIO GRANDE DO NORTE  
+## 2º Ano Informática para Internet - Vespertino
 
+---
+
+### Disciplina: Programação Orientada a Objetos (POO)  
+**Professor(a):** Max Miller  
+**Alunos:** Marcos Gustavo da Silva Araújo e Jullyane Sandra Oliveira de Moura Medeiros  
+**Turma:** 1V
+
+## Documentação do Projeto: Super Voice Bros
 
 ### 1. Visão Geral
 
@@ -139,3 +145,5 @@ SpeechRecognition==3.10.0
 pyaudio==0.2.13
 ```
 come to the Super-Voice-Bros wiki!
+
+***
