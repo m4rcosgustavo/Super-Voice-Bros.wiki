@@ -32,50 +32,40 @@ Super Voice Bros não é apenas uma releitura moderna de um clássico; ele tamb�
 ### O que é o Super Voice Bros?
 
 Super Voice Bros é um jogo de plataforma onde o personagem é controlado unicamente pela voz. Utilizando bibliotecas de reconhecimento de fala, o jogo responde a comandos vocais como "pular", "correr", "parar" e outros, oferecendo uma experiência imersiva e acessível.
-#### 2.1 Funcionalidades Principais
+#### 2.1 Funcionalidades e Mecânicas Principais
 
-* **Comandos de voz para controle total:**
-  * “Pular” – salto simples
-  * “Correr” – acelera o personagem
-  * “Agachar” – abaixa o personagem
-  * “Parar” – congela o personagem
-  * “Super salto” – salto maior e mais longo
-  * “Ataque” – ataque giratório contra inimigos
-    
-* **Tecnologia de reconhecimento de voz ajustável**
-  * Reconhecimento por entonação (ex: gritar = salto maior)
-  * Configurações sensíveis para diferentes ambientes
-    
-* **Desafios por fase:**
-  * Obstáculos, inimigos e plataformas móveis
-  * Detecção de comandos rápidos e claros
-  * Fases com níveis de dificuldade progressivos
+**Comandos de voz e movimentos:**
+- "Pular" – salto simples
+- "Correr" – acelera o personagem
+- "Agachar" – abaixa o personagem
+- "Parar" – congela o personagem
+- "Super salto" – salto maior e mais longo
+- "Ataque" – ataque giratório contra inimigos
+- Comando de eco (ação especial)
 
-#### Mecânicas de Controle
+**Reconhecimento de voz avançado:**
+- Interpreta entonação vocal (ex: gritar = salto maior)
+- Detecta comandos simultâneos (ex: correr + pular)
+- Configuração de sensibilidade adaptável ao ambiente
 
-- Reconhecimento e resposta a comandos vocais em tempo real.
-- Movimentação completa: correr, pular, agachar e parar.
-- Ações especiais: super salto, ataque giratório, comando de eco.
+**Desafios e fases:**
+- Obstáculos, inimigos e plataformas móveis
+- Fases com dificuldade progressiva
+- Bônus por combos de comandos bem executados
 
-#### Lógica de Funcionamento
+**Sistema de jogo:**
+- Detecção de colisões com inimigos e obstáculos
+- Sistema de pontuação dinâmica baseado na performance vocal
 
-- Interpretação de entonação vocal: intensidade da voz altera o tipo de salto.
-- Sistema de colisão: obstáculos, inimigos e plataformas móveis.
-- Reconhecimento de múltiplos comandos simultâneos.
-- Pontuação dinâmica: bônus por combos de ações bem executadas com voz.
+**Interface gráfica:**
+- Estilo retrô com animações leves
+- Exibição de pontuação, fase atual, comandos detectados e status do microfone
+- Telas personalizadas de início, pausa e game over
 
-#### Interface Gráfica
-
-- Visual estilo retrô com animações leves.
-- Exibição de: pontuação, fase atual, comandos detectados e status do microfone.
-- Telas de início, pausa e game over personalizadas.
-
-#### Extras
-
-- Efeitos sonoros para ações como pulo, dano, vitória e derrota.
-- Gravação de recordes e configuração de voz usando arquivo `.json`.
-- Compatibilidade com diferentes microfones e ambientes de som.
-
+**Extras:**
+- Efeitos sonoros para pulos, danos, vitórias e derrotas
+- Gravação de recordes e configurações em arquivo JSON
+- Compatível com diversos microfones e ambientes de som
 
 ### 2.2 Personagens sugeridos
 Os personagens de Super Voice Bros foram criados com base em arquétipos clássicos de jogos de plataforma, especialmente do universo Super Mario Bros, mas adaptados à proposta vocal do jogo. Cada personagem tem um nome marcante, fácil de lembrar e relacionado ao conceito de som, fala ou interferência. A seguir, apresentamos os personagens principais:
