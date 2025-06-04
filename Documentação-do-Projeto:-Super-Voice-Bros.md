@@ -51,6 +51,32 @@ Super Voice Bros é um jogo de plataforma onde o personagem é controlado unicam
   * Detecção de comandos rápidos e claros
   * Fases com níveis de dificuldade progressivos
 
+#### Mecânicas de Controle
+
+- Reconhecimento e resposta a comandos vocais em tempo real.
+- Movimentação completa: correr, pular, agachar e parar.
+- Ações especiais: super salto, ataque giratório, comando de eco.
+
+#### Lógica de Funcionamento
+
+- Interpretação de entonação vocal: intensidade da voz altera o tipo de salto.
+- Sistema de colisão: obstáculos, inimigos e plataformas móveis.
+- Reconhecimento de múltiplos comandos simultâneos.
+- Pontuação dinâmica: bônus por combos de ações bem executadas com voz.
+
+#### Interface Gráfica
+
+- Visual estilo retrô com animações leves.
+- Exibição de: pontuação, fase atual, comandos detectados e status do microfone.
+- Telas de início, pausa e game over personalizadas.
+
+#### Extras
+
+- Efeitos sonoros para ações como pulo, dano, vitória e derrota.
+- Gravação de recordes e configuração de voz usando arquivo `.json`.
+- Compatibilidade com diferentes microfones e ambientes de som.
+
+
 ### 2.2 Personagens sugeridos
 Os personagens de Super Voice Bros foram criados com base em arquétipos clássicos de jogos de plataforma, especialmente do universo Super Mario Bros, mas adaptados à proposta vocal do jogo. Cada personagem tem um nome marcante, fácil de lembrar e relacionado ao conceito de som, fala ou interferência. A seguir, apresentamos os personagens principais:
 
