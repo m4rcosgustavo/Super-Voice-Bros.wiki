@@ -112,19 +112,21 @@ Os personagens de *Super Voice Bros* foram criados com base em arquétipos clás
 
 ---
 
-### **2.6 Arquitetura do Código**  
+## **Estrutura do Projeto**
+
+```bash
 super_voice_bros/
 │
-├── main.py # Arquivo principal
-├── voice_control.py # Padrões de reconhecimento de voz
-├── player.py # Lógica do personagem e movimentos
-├── enemies.py # Gerenciamento dos inimigos
-├── levels/ # Estrutura e dados das fases
-├── assets/ # Imagens, sons e fontes
-│ ├── images/
-│ ├── sounds/
-│ └── fonts/
-└── utils.py # Funções auxiliares e ferramentas
+├── main.py               # Arquivo principal
+├── voice_control.py      # Padrões de reconhecimento de voz
+├── player.py             # Lógica do personagem e movimentos
+├── enemies.py            # Gerenciamento dos inimigos
+├── levels/               # Estrutura e dados das fases
+├── assets/               # Imagens, sons e fontes
+│   ├── images/           # Sprites e elementos visuais
+│   ├── sounds/           # Efeitos sonoros e música
+│   └── fonts/            # Tipografias do jogo
+└── utils.py              # Funções auxiliares e ferramentas
 
 text
 
