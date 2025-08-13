@@ -112,7 +112,7 @@ Os personagens de *Super Voice Bros* foram criados com base em arquétipos clás
 
 ---
 
-## **Estrutura do Projeto**
+# Estrutura do Projeto
 
 ```bash
 super_voice_bros/
@@ -127,24 +127,21 @@ super_voice_bros/
 │   ├── sounds/           # Efeitos sonoros e música
 │   └── fonts/            # Tipografias do jogo
 └── utils.py              # Funções auxiliares e ferramentas
-
-text
-
 ---
 
-## **3. Etapas de Entrega (Cronograma Detalhado)**  
+# 3. Etapas de Entrega (Cronograma Detalhado)
 
 | Etapa | Descrição | Período |
 |-------|-----------|---------|
-| **1** | Protótipo Básico (Pygame + reconhecimento de voz) | Semanas 1-2 |
-| **2** | Lógica do Jogo (inimigos, colisões, comandos simultâneos) | Semanas 3-4 |
-| **3** | Polimento (gráficos, sons, sensibilidade de voz) | Semana 5 |
-| **4** | Testes e Entrega Final (correção de bugs) | Semana 6 |
+| 1 | Protótipo Básico (Pygame + reconhecimento de voz) | Semanas 1-2 |
+| 2 | Lógica do Jogo (inimigos, colisões, comandos simultâneos) | Semanas 3-4 |
+| 3 | Polimento (gráficos, sons, sensibilidade de voz) | Semana 5 |
+| 4 | Testes e Entrega Final (correção de bugs) | Semana 6 |
 
----
+# 4. Requisitos Técnicos
 
-## **4. Requisitos Técnicos**  
-### **4.1 Exemplo de dependências (`requirements.txt`)**  
+## 4.1 Exemplo de dependências (`requirements.txt`)
+
 ```python
 pygame==2.5.2
 SpeechRecognition==3.10.0
