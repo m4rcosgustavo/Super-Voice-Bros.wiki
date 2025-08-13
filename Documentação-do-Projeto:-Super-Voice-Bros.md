@@ -1,7 +1,4 @@
-
-# Super Voice Bros
-
-**Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Norte**  
+# Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Norte
 **2º Ano Informática para Internet - Vespertino**  
 **Disciplina:** Programação Orientada a Objetos (POO)  
 **Professor:** Max Miller  
